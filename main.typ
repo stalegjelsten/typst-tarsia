@@ -1,28 +1,29 @@
 #import "@preview/cetz:0.4.1"
 #import "@preview/suiji:0.4.0"
-#import "@preview/zero:0.3.3": num, set-num
+#import "@preview/zero:0.3.3": num, set-num, set-group
 
-#set-num(product: math.dot, tight: false, decimal-separator: ",")
+#set-num(product: math.dot, decimal-separator: ",")
+#set-group(treshold: 4, separator: sym.space.thin)
 
 #let problems = (
-([$ 1/4 $], [$ num(0.25) $]),
-([$3/8$], [$num(0.375)$]),
+([$ 1/4 $], [$ num[0.25] $]),
+([$3/8$], [$num[0.375]$]),
 ([$7/20$], [$35" %"$]),
-([$5/8$], [$num(62.5)" %"$]),
-([$num(0.07)$], [$7" %"$]),
-([$9/20$], [$num(0.45)$]),
+([$5/8$], [$num[62.5]" %"$]),
+([$num[0.07]$], [$7" %"$]),
+([$9/20$], [$num[0.45]$]),
 ([$11/25$], [$44" %"$]),
-([$1/5$], [$num(0.2)$]),
-([$12" % vekst"$], [$num(1.12)$]),
-([$30" % reduksjon"$], [$num(0.7)$]),
-([$num(1.5)$], [$50" % økning"$]),
-([$num(0.84)$], [$16" % nedgang"$]),
+([$1/5$], [$num[0.2]$]),
+([$12" % vekst"$], [$num[1.12]$]),
+([$30" % reduksjon"$], [$num[0.7]$]),
+([$num[1.5]$], [$50" % økning"$]),
+([$num[0.84]$], [$16" % nedgang"$]),
 ([$2^3 dot 2^4$], [$2^7$]),
 ([$5^6 / 5^2$], [$5^4$]),
 ([$(3^2)^3$], [$3^6$]),
 ([$2^(-3)$], [$1/8$]),
 ([$(a dot b)^2$], [$a^2 dot b^2$]),
-([$num(4.5e-3)$], [$9/2000$]),
+([$num[4.5e-3]$], [$9/2000$]),
 )
 
 // #let problems = (
